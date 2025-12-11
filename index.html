@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZapCar Premium | Viagens com Estilo, Segurança e Conforto</title>
+
+  <meta name="description" content="Serviço premium de transporte com motorista profissional em terra boa, malu, Cianorte, Maringá, Engenheiro Beltrão e região. Ideal para quem busca tranquilidade e discrição." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="🚗💨 Precisa de carro particular HOJE? Abre no Whats que eu vou até você" />
+  <meta property="og:description" content="🚗💨 Precisa de carro particular HOJE? Abre no Whats que eu vou até você, Serviço exclusivo de transporte premium no Paraná: Terra boa, Cianorte, Campo Mourão, Maringá, Engenheiro Beltrão e região. Motorista profissional, discreto e confiável." />
+  <meta property="og:image" content="https://viniciusxtrad.github.io/uber-profissional/teste0912.jpg" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    @keyframes shine {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 0 30px rgba(0, 255, 157, 0.5); }
+      50% { box-shadow: 0 0 60px rgba(0, 255, 157, 0.9); }
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* HERO IMAGE */
+    .hero-image-container {
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .hero-image {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      object-position: center;
+      max-height: 500px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 50%, #0f0f23 100%);
+      padding: 80px 30px 100px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(0, 255, 157, 0.15) 0%, transparent 70%);
+      top: -300px;
+      right: -200px;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+      bottom: -250px;
+      left: -150px;
+      animation: float 10s ease-in-out infinite;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(135deg, #00ff9d, #00d484);
+      color: #000;
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.9em;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+      animation: pulse 2s infinite;
+    }
+
+    .hero h1 {
+      font-size: 4em;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 30px;
+      background: linear-gradient(135deg, #fff 0%, #00ff9d 50%, #6366f1 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: shine 4s linear infinite;
+    }
+
+    .hero-subtitle {
+      font-size: 1.5em;
+      color: #b4b4b4;
+      margin-bottom: 50px;
+      line-height: 1.6;
+    }
+
+    .hero-subtitle strong {
+      color: #00ff9d;
+      font-weight: 700;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00ff9d, #00d484);
+      color: #000;
+      padding: 22px 50px;
+      border-radius: 50px;
+      font-size: 1.3em;
+      font-weight: 900;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 40px rgba(0, 255, 157, 0.4);
+      border: 3px solid transparent;
+      display: inline-block;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transition: 0.5s;
+    }
+
+    .btn-primary:hover::before {
+      left: 100%;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 50px rgba(0, 255, 157, 0.6);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .section {
+      padding: 100px 30px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 3em;
+      font-weight: 900;
+      margin-bottom: 20px;
+      background: linear-gradient(135deg, #fff, #00ff9d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      font-size: 1.3em;
+      color: #b4b4b4;
+      margin-bottom: 70px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* DESTINOS/ROTAS */
+    .destinos {
+      background: linear-gradient(180deg, #0a0a0a 0%, #0f0f23 100%);
+    }
+
+    .destinos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto 40px;
+    }
+
+    .destino-card {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(0, 255, 157, 0.05) 100%);
+      padding: 40px 25px;
+      border-radius: 25px;
+      text-align: center;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .destino-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0, 255, 157, 0.1) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .destino-card:hover::before {
+      opacity: 1;
+    }
+
+    .destino-card:hover {
+      transform: translateY(-10px);
+      border-color: #00ff9d;
+      box-shadow: 0 20px 60px rgba(0, 255, 157, 0.2);
+    }
+
+    .destino-icon {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .destino-name {
+      font-size: 1.3em;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .destinos-text {
+      text-align: center;
+      font-size: 1.2em;
+      color: #b4b4b4;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .destinos-text strong {
+      color: #00ff9d;
+    }
+
+    /* DIFERENCIAIS */
+    .diferenciais {
+      background: #0a0a0a;
+    }
+
+    .diferenciais-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 35px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .diferencial-card {
+      background: linear-gradient(135deg, #1a1a3e 0%, #0f0f23 100%);
+      padding: 45px 35px;
+      border-radius: 25px;
+      text-align: center;
+      border: 2px solid rgba(99, 102, 241, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .diferencial-card:hover {
+      border-color: #6366f1;
+      transform: translateY(-5px);
+      box-shadow: 0 20px 50px rgba(99, 102, 241, 0.3);
+    }
+
+    .diferencial-icon {
+      font-size: 4em;
+      margin-bottom: 25px;
+    }
+
+    .diferencial-title {
+      font-size: 1.7em;
+      font-weight: 800;
+      margin-bottom: 15px;
+      color: #00ff9d;
+    }
+
+    .diferencial-text {
+      color: #b4b4b4;
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+
+    /* TIPOS DE VIAGEM */
+    .tipos-viagem {
+      background: linear-gradient(180deg, #0f0f23 0%, #1a1a3e 100%);
+    }
+
+    .tipos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .tipo-card {
+      background: linear-gradient(135deg, rgba(0, 255, 157, 0.05) 0%, rgba(99, 102, 241, 0.05) 100%);
+      padding: 40px 30px;
+      border-radius: 25px;
+      text-align: center;
+      border: 2px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.3s ease;
+    }
+
+    .tipo-card:hover {
+      transform: translateY(-5px);
+      border-color: #00ff9d;
+      box-shadow: 0 20px 50px rgba(0, 255, 157, 0.2);
+    }
+
+    .tipo-icon {
+      font-size: 3.5em;
+      margin-bottom: 20px;
+    }
+
+    .tipo-title {
+      font-size: 1.5em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .tipo-text {
+      color: #b4b4b4;
+      font-size: 1.1em;
+    }
+
+    /* SOBRE */
+    .sobre {
+      background: #0a0a0a;
+      text-align: center;
+    }
+
+    .sobre-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .sobre-icon {
+      font-size: 5em;
+      margin-bottom: 30px;
+    }
+
+    .sobre-text {
+      font-size: 1.3em;
+      color: #b4b4b4;
+      line-height: 1.9;
+      margin-bottom: 30px;
+    }
+
+    .sobre-text strong {
+      color: #00ff9d;
+      font-weight: 700;
+    }
+
+    /* CTA FINAL */
+    .cta-final {
+      background: linear-gradient(135deg, #1a1a3e 0%, #0f0f23 50%, #1a1a3e 100%);
+      text-align: center;
+      padding: 100px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-final::before {
+      content: '';
+      position: absolute;
+      width: 800px;
+      height: 800px;
+      background: radial-gradient(circle, rgba(0, 255, 157, 0.15) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      animation: pulse 4s infinite;
+    }
+
+    .cta-final-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .cta-final h2 {
+      font-size: 3.5em;
+      font-weight: 900;
+      margin-bottom: 30px;
+      line-height: 1.2;
+    }
+
+    .cta-final p {
+      font-size: 1.4em;
+      color: #b4b4b4;
+      margin-bottom: 50px;
+      line-height: 1.7;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp-float {
+      position: fixed;
+      width: 70px;
+      height: 70px;
+      bottom: 30px;
+      right: 30px;
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      color: #fff;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 36px;
+      box-shadow: 0 10px 40px rgba(37, 211, 102, 0.6);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.15);
+      box-shadow: 0 15px 50px rgba(37, 211, 102, 0.8);
+    }
+
+    /* FOOTER */
+    .footer {
+      background: #000;
+      padding: 50px 30px 30px;
+      text-align: center;
+      border-top: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-content {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .footer-logo {
+      font-size: 2.5em;
+      font-weight: 900;
+      background: linear-gradient(135deg, #00ff9d, #6366f1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 20px;
+    }
+
+    .footer-text {
+      color: #666;
+      font-size: 1em;
+      margin: 15px 0;
+    }
+
+    /* RESPONSIVO */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5em;
+      }
+
+      .hero-subtitle {
+        font-size: 1.2em;
+      }
+
+      .section-title {
+        font-size: 2.2em;
+      }
+
+      .btn-primary {
+        width: 100%;
+        padding: 20px 30px;
+        font-size: 1.1em;
+      }
+
+      .section {
+        padding: 60px 20px;
+      }
+
+      .destinos-grid,
+      .diferenciais-grid,
+      .tipos-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .cta-final h2 {
+        font-size: 2.2em;
+      }
+
+      .whatsapp-float {
+        width: 60px;
+        height: 60px;
+        font-size: 32px;
+        bottom: 20px;
+        right: 20px;
+      }
+
+      .hero-image {
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.8em;
+      }
+
+      .hero-image {
+        max-height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <!-- HERO IMAGE -->
+    <div class="hero-image-container">
+<img class="hero-image" src="https://viniciusxtrad.github.io/uber-profissional/deade122.jpg" alt="ZapCar Premium - Transporte de luxo no Paraná" loading="eager" />
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge">🚗 Premium</div>
+        <h1>ZapCar PREMIUM<br>Conforto e Segurança</h1>
+        <p class="hero-subtitle">
+          Serviço exclusivo de transporte premium no Paraná: <strong>terra boa, Cianorte, Campo Mourão, Maringá, Engenheiro Beltrão</strong> e região. Motorista profissional, discreto e confiável.
+        </p>
+        <a href="https://wa.me/554499270000?text=Olá!%20Gostaria%20de%20cotar%20uma%20viagem%20premium%20e%20saber%20mais." class="btn-primary">
+          💬 Solicitar Agora no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ROTAS PREMIUM -->
+    <section class="section destinos">
+      <h2 class="section-title">Rotas Premium</h2>
+      <p class="section-subtitle">
+        Viagens personalizadas para negócios, lazer ou compromissos importantes:
+      </p>
+
+      <div class="destinos-grid">
+        <div class="destino-card">
+          <div class="destino-icon">📍</div>
+          <div class="destino-name">Cianorte</div>
+        </div>
+        <div class="destino-card">
+          <div class="destino-icon">📍</div>
+          <div class="destino-name">Campo Mourão</div>
+        </div>
+        <div class="destino-card">
+          <div class="destino-icon">📍</div>
+          <div class="destino-name">Maringá</div>
+        </div>
+        <div class="destino-card">
+          <div class="destino-icon">📍</div>
+          <div class="destino-name">Engenheiro Beltrão</div>
+        </div>
+        <div class="destino-card">
+          <div class="destino-icon">🗺️</div>
+          <div class="destino-name">Região Completa</div>
+        </div>
+      </div>
+
+      <p class="destinos-text">
+        <strong>Precisa ir para outro destino?</strong> Consulte disponibilidade!
+      </p>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section diferenciais">
+      <h2 class="section-title">Por Que Escolher o ZapCar Premium?</h2>
+      <p class="section-subtitle">
+        Mais que um serviço, uma experiência de transporte de excelência
+      </p>
+
+      <div class="diferenciais-grid">
+        <div class="diferencial-card">
+          <div class="diferencial-icon">🛡️</div>
+          <h3 class="diferencial-title">Segurança Total</h3>
+          <p class="diferencial-text">
+            Motorista experiente, com treinamento em direção defensiva e respeito total às leis de trânsito.
+          </p>
+        </div>
+
+        <div class="diferencial-card">
+          <div class="diferencial-icon">✨</div>
+          <h3 class="diferencial-title">Conforto Premium</h3>
+          <p class="diferencial-text">
+            Veículo moderno, higienizado, com ar-condicionado, ambiente silencioso.
+          </p>
+        </div>
+
+        <div class="diferencial-card">
+          <div class="diferencial-icon">⏰</div>
+          <h3 class="diferencial-title">Pontualidade</h3>
+          <p class="diferencial-text">
+            Chegamos no horário marcado. Serviço com total discrição.
+          </p>
+        </div>
+
+        <div class="diferencial-card">
+          <div class="diferencial-icon">🥇️</div>
+          <h3 class="diferencial-title">Atendimento Personalizado</h3>
+          <p class="diferencial-text">
+            Priorizamos seu conforto. Ambiente acolhedor, respeitoso e seguro.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIPOS DE VIAGEM -->
+    <section class="section tipos-viagem">
+      <h2 class="section-title">Ideal Para</h2>
+      <p class="section-subtitle">
+        Transporte premium para todas as suas necessidades
+      </p>
+
+      <div class="tipos-grid">
+        <div class="tipo-card">
+          <div class="tipo-icon">✈️</div>
+          <h3 class="tipo-title">Aeroportos</h3>
+          <p class="tipo-text">Maringá</p>
+        </div>
+
+        <div class="tipo-card">
+          <div class="tipo-icon">🏥</div>
+          <h3 class="tipo-title">Consultas Médicas</h3>
+          <p class="tipo-text">Exames, terapias e tratamentos</p>
+        </div>
+
+        <div class="tipo-card">
+          <div class="tipo-icon">💼</div>
+          <h3 class="tipo-title">Reuniões Corporativas</h3>
+          <p class="tipo-text">Chegue com elegância e tranquilidade</p>
+        </div>
+
+        <div class="tipo-card">
+          <div class="tipo-icon">👗</div>
+          <h3 class="tipo-title">Eventos & Lazer</h3>
+          <p class="tipo-text">Casamentos, festas, compras e mais</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section sobre">
+      <h2 class="section-title">Sobre o Serviço</h2>
+      <div class="sobre-content">
+        <div class="sobre-icon">💎️</div>
+        <p class="sobre-text">
+          Um serviço premium pensado para pessoas exigentes. Oferecemos discrição, profissionalismo e um ambiente seguro para você relaxar durante o trajeto.
+        </p>
+        <p class="sobre-text">
+          <strong>Estilo, segurança e tranquilidade</strong> — em cada quilômetro.
+        </p>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final">
+      <div class="cta-final-content">
+        <h2>Agende Sua Viagem Premium Hoje!</h2>
+        <p>
+          Esqueça transportes impessoais. Tenha um motorista confiável para cada ocasião.
+        </p>
+        <a href="https://wa.me/554499270000?text=Olá!%20Quero%20agendar%20minha%20viagem%20premium.%20Meu%20destino%20é:" class="btn-primary">
+          🚗 Falar Agora no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-logo">ZapCar Premium</div>
+        <p class="footer-text">📍 terra boa • Cianorte • Campo Mourão • Maringá • Engenheiro Beltrão • Região</p>
+        <p class="footer-text">🚗 Segurança • Conforto • Estilo</p>
+        <p class="footer-text" style="margin-top: 20px;">© 2025 ZapCar – Todos os direitos reservados</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/554499270000?text=Olá!%20Gostaria%20de%20cotar%20uma%20viagem%20premium%20e%20saber%20mais." class="whatsapp-float" target="_blank">
+    💬
+  </a>
+</body>
+</html>
